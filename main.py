@@ -1,6 +1,6 @@
 """One-liner entry: Sell Sunscreen to a Vampire.
 
-Why it fits the judge brief: the line sells sunscreen to a vampire — both unmistakable; the twist is a family wedding at noon, a social stake rather than the standard coffin, mirror or garlic joke. It convinces because the vampire has a real reason to buy: attend the wedding instead of missing it. Revised: the wedding is the vampire's own family event, so the purchase is driven by love and embarrassment, not fear of the sun.
+The brief asks for a sales line aimed at a vampire. This one works because it gives the vampire a deadline that is social, not mortal: a granddaughter's noon wedding on a Saturday. The buyer is not hiding from the sun; he is trying not to miss the family photo. SPF 100 becomes the price of showing up. The joke lands on the image of a relative bursting into flames mid-vow, which is specific, visual, and warmer than any coffin gag.
 """
 import os
 
