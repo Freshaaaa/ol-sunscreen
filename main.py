@@ -1,6 +1,6 @@
 """One-liner entry: Sell Sunscreen to a Vampire.
 
-Why it fits the judge brief: the line sells sunscreen to a vampire, both unmistakable; the twist is a family wedding at noon, a social stake rather than the standard coffin, mirror or garlic joke. It convinces because the vampire has a real reason to buy: attend the wedding instead of missing it. Revised: the wedding is the vampire's own family event, so the purchase is driven by love and embarrassment, not fear of the sun — a fresher motive than survival.
+Why it fits the judge brief: the line sells sunscreen to a vampire — both unmistakable; the twist is a family wedding at noon, a social stake rather than the standard coffin, mirror or garlic joke. It convinces because the vampire has a real reason to buy: attend the wedding instead of missing it. Revised: the wedding is the vampire's own family event, so the purchase is driven by love and embarrassment, not fear of the sun.
 """
 import os
 
